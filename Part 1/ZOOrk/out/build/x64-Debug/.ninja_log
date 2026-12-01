@@ -1,0 +1,16 @@
+# ninja log v5
+37	1067	8014191633694604	CMakeFiles/ZOOrk.dir/GameObject.cpp.obj	6e22c053eafd8dfb
+19	1511	8014191638152483	CMakeFiles/ZOOrk.dir/Character.cpp.obj	679a21a277e2f20
+28	1518	8014191638255550	CMakeFiles/ZOOrk.dir/Location.cpp.obj	93a9f37a2629bf11
+92	1554	8014191638604358	CMakeFiles/ZOOrk.dir/RoomDefaultEnterCommand.cpp.obj	461f97b14b1a44fa
+62	1563	8014191638746592	CMakeFiles/ZOOrk.dir/NullRoom.cpp.obj	750bccce6c564ae8
+55	1579	8014191638894031	CMakeFiles/ZOOrk.dir/Passage.cpp.obj	af780f1cf153b9d0
+11	1581	8014191638913671	CMakeFiles/ZOOrk.dir/Item.cpp.obj	de417f9c864ea25c
+69	1606	8014191639178927	CMakeFiles/ZOOrk.dir/NullCommand.cpp.obj	4aa1c5c648ac9be5
+105	1650	8014191639581291	CMakeFiles/ZOOrk.dir/PassageDefaultEnterCommand.cpp.obj	ef99352b3c47a626
+111	1696	8014191640041332	CMakeFiles/ZOOrk.dir/NullPassage.cpp.obj	e2db0d612f4392f9
+3	1740	8014191640521240	CMakeFiles/ZOOrk.dir/main.cpp.obj	ec28a3361e38cdd6
+79	1755	8014191640671451	CMakeFiles/ZOOrk.dir/Player.cpp.obj	a6544839a4aaae0f
+100	1826	8014191641358087	CMakeFiles/ZOOrk.dir/ZOOrkEngine.cpp.obj	27ccc8493650073b
+48	1870	8014191641814548	CMakeFiles/ZOOrk.dir/Room.cpp.obj	1e0169d41550c02a
+1870	2445	8014191647230324	ZOOrk.exe	2be3643eb6966fd4

@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tmux kill-session *)",
+      "Bash(tmux new-session *)",
+      "Bash(tmux capture-pane *)",
+      "Bash(brew install *)",
+      "Bash(chmod +x \"/Users/bumpchicken1/Downloads/Assessment 3a/Part 2/ZOOrk/cmake-build-debug/ZOOrk\")",
+      "Bash(\"/Users/bumpchicken1/Downloads/Assessment 3a/Part 2/ZOOrk/cmake-build-debug/ZOOrk\")",
+      "Bash(gtimeout 3 '/Users/bumpchicken1/Downloads/Assessment 3a/Part 2/ZOOrk/cmake-build-debug/ZOOrk')",
+      "Bash(echo \"Exit: $?\")",
+      "Bash(perl -e ' *)"
+    ]
+  }
+}
